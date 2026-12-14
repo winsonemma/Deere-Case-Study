@@ -1,0 +1,52 @@
+# Case Study Quality Report — Re-check after corrections
+
+Generated: Sunday, December 13, 2026, 11:29 PM – 11:31 PM ET
+Verifier: independent — the same verifying session as verify-all-2026-12-13.log. It did not write the drafts or make the corrections.
+Scope: confirm each finding from the first pass was fixed against the source, and look for new defects the correction round introduced. Method: a line diff of the corrected files against the tree frozen at 11:20 PM, every changed line checked against its cited source, the quote script re-run on all three documents, and a search for leftover instances of each defect.
+
+## Frozen state (corrected tree)
+
+| File | Words | Range | MD5 |
+|---|---|---|---|
+| Deere_Additional_Sources.md | 4,601 | 3,000–5,000 | 4a7ce1904474bd6afc6242d0f7eeff12 |
+| Deere_Case.md | 2,938 | 1,500–3,000 | 910c088d247c32d5c55473fdfa5a93fa |
+| Deere_Supplement.md | 1,487 | 500–1,500 | e3527b4dc7468db2db76869973412c53 |
+
+Re-read at 11:30 PM: unchanged. All three are within range. The Supplement has 13 words of headroom and the Main Case has 62, so any further addition needs an equal cut.
+
+## Summary
+
+| Check | Units examined | Pass | Warn | Fail |
+|---|---|---|---|---|
+| Earlier findings re-checked | 12 (F1, F2, W1–W10) | 12 fixed | 0 | 0 |
+| Changed lines checked against sources | 31 changed lines (MC 12, AS 10, Supp 9) | 30 | 1 | 0 |
+| Quotes | 110 spans traced by script | 106 verbatim + 4 bibliography titles (™ / scanned PDF, as before) | 0 | 0 |
+| Leftover-instance search | "$1 fallow", "since 2020", "farmers' data", "monetize", "sells about 60%" in all 3 documents | 0 leftovers | — | — |
+
+**Overall status:** Ready, apart from one new warning (N1) and the 2 carried debt items.
+
+## Earlier findings: did each fix land?
+
+- F1 fallow fee: fixed in all 3 documents. $5 per in-crop acre is cited to #12; $1 fallow is dated to 2025 [#6]; "no additional cost by late 2026" is cited to #12. Matches #12 ("no additional cost for fallow application passes"). MC L119 now says "fallow passes are free", a fair simplification of "no additional cost". Fixed.
+- F2 Hindman title: MC L15 and AS L32 now say CTO since 2020, SVP since 2023 [#3]. Matches the 10-K. Fixed.
+- W1 miscitation: MC L19 now cites the per-acre fee and license to [#6, #12] and the free tools to [#24]. Fixed.
+- W2 decision ownership: MC L21 adds a case writer's note saying the framing is a teaching choice. Fixed (disclosed).
+- W3 data pledge: MC L105 now says "any JD data with other parties". Matches #24. Fixed.
+- W4 analyst question: MC L84 now says it was about AI and the Operations Center. Matches #4 (Revich). Fixed.
+- W5 geography and qualifier: MC table row cites [#6, #4] and adds "non-residual herbicide"; AS L119 cites [#6, #4]. Fixed.
+- W6 Blue River link and Bear Flag: MC L26 cites [#18, #14]; Bear Flag now cites [#18]. #14 supports "the concept was expanded to identify and eradicate weeds in row crop agriculture". (The MC wording is close to #14's but isn't presented as a quote. Low risk.) Fixed.
+- W7 overgeneralizations: Supp L72 gives McKinsey's 16%/36%; Supp L82 names Berg. Fixed.
+- W8 quote labeling: AS L183 adds "(the reporter's words)"; AS L32 now says "one quotes him in news reporting [#23]". Fixed.
+- W9 unsourced statements: glossary now cites a source for each term. The EOP definition now matches #4's glossary. Green-on-brown is sourced to #7. MC L99 swaps the fixed-cost reasoning for the Arkansas 819-acre figure [#14]. "In 2024" dates the 60% share in MC and Supp. AS L105 now attributes the tariff figure to NYT reporting. MC L66 says "the sprayer was run". Fixed. (Supp glossary "Post-emergence herbicide … after weeds have emerged [#14]": #14 uses the term but doesn't define it. Trivial.)
+- W10 stale labels: footers and disclaimers updated in all 3 documents; the Arkansas capture header now says INTERESTED. Fixed.
+
+## New finding from the correction round
+
+N1 (Warn). Supplement L15: "*Green-on-green* capability, which Deere added with See & Spray Generation 2, targets weeds within a crop [#7]."
+ - #7 is about Australia. It says Generation 2 "will deliver green-on-green capability". It does not say Deere first added green-on-green with Gen 2.
+ - The same section (L17), #35 and #6 show that See & Spray has sprayed weeds within corn, soybean and cotton crops in the U.S. since 2021. Read alone, L15 implies green-on-green is new everywhere in 2026, which contradicts L17.
+ - Suggested fix: "In Australia, Deere added green-on-green capability with See & Spray Generation 2 [#7]". L18 then repeats it and could be cut, which also frees words.
+
+## Verification debt
+
+Re-checked the 5 items the drafting session marked verified: each fix is confirmed against the source (above). Added 1 new item (N1). Open: 3 (2 carried: ASR audio check; Motley Fool vs. Deere's official replay; plus N1).

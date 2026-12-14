@@ -1,0 +1,133 @@
+# Verification Debt Tracker
+# Auto-maintained by /write-document and verification skills.
+# Do not edit manually.
+#
+# Each item tracks an unverified AI-generated claim that needs
+# a source or correction before publication.
+#
+# Statuses: unverified | verified | removed | flagged
+#
+# Example item:
+#   - claim: "Revenue grew 35% year-over-year"
+#     document: "Main Case"
+#     source_needed: "Q4 earnings report or 10-K filing"
+#     status: unverified
+#     date_added: "2026-02-23"
+last_updated: "2026-12-13"  # official call transcript check, 11:59 PM ET
+items:
+  - claim: "Jahmy Hindman is Deere & Company's Chief Technology Officer
+      (protagonist title in case-config.yaml)"
+    document: "case-config.yaml (protagonist); will carry into all documents"
+    source_needed: "Current Deere leadership page, recent press release, or
+      latest 10-K/proxy confirming his title as of the case's timeframe"
+    status: verified
+    date_added: "2026-12-13"
+    date_resolved: "2026-12-13"
+    source: "Source #1, Pioneers of AI episode page (May 6, 2026): guest bio reads
+      'SVP & CTO of Deere & Co. since 2020'; the host also introduces him as
+      CTO of John Deere"
+    note: "Suggested by Claude from its own knowledge during setup-case.
+      Partial support found: Deere press release of June 2, 2023 (via Yahoo
+      Finance) says he was elected SVP in addition to CTO, a role held since
+      2020. Not yet confirmed as current in Dec 2026; Deere's leadership page
+      could not be read automatically. Resolved by source #1 (May 2026). Title
+      is current as of May 2026; no later source found. Full title is Senior
+      Vice President and Chief Technology Officer."
+  - claim: "Hindman quotations from machine (ASR) transcripts in Exhibit 1a:
+      #34 Farm Journal at 3:17, 7:04, 8:41, 12:51, 13:13; #1 Pioneers of AI
+      ('triple win'; 'catching up on the digital side')"
+    document: "Additional Sources"
+    source_needed: "Listen to the audio at each timestamp (YouTube fcbogl8EVwI;
+      Pioneers of AI episode audio) and confirm or correct the wording"
+    status: verified
+    verified_by: "Emma Winson (author), by listening to the audio"
+    date_verified: "2026-12-14"
+    date_added: "2026-12-13"
+    note: "Wording matches the saved transcript files exactly (machine check),
+      but the transcripts themselves are uncorrected speech-to-text.
+      Closed 2026-12-14 12:02 AM ET: Emma reported she listened to the quotes
+      and asked to close the item; she reported no wording changes."
+  - claim: "Seibert and Revich quotations from the Q4 2026 earnings call"
+    document: "Additional Sources"
+    source_needed: "Deere's official call replay or transcript (deere.com
+      investor relations) to confirm the Motley Fool wording"
+    status: verified
+    date_added: "2026-12-13"
+    note: "Motley Fool states its transcript may contain errors. Wording
+      matches the saved file exactly."
+    date_resolved: "2026-12-13"
+    method: "Deere's official transcript PDF (FactSet CallStreet 'Corrected
+      Transcript', 21 pp., image-only) downloaded from s22.q4cdn.com and saved
+      as transcripts/deere-q4-2026-earnings-call-transcript-official.pdf; text
+      read by OCR with Apple Vision (.txt beside it); all 4 quotes found in the
+      OCR text, then checked by eye against page images of pp. 11, 16 and 17."
+    resolution: "Fixed 2026-12-13: 3 of 4 quotes matched word for word. One
+      correction: 'tough year in Ag markets' changed to 'tough year in ag
+      markets' (lowercase in Deere's transcript, p. 11) in Additional Sources
+      (Exhibit 1b and bibliography #4)."
+  - claim: "Application Savings Guarantee fallow fee of $1 per acre not sprayed,
+      presented as current late-2026 pricing"
+    document: "Main Case (L74), Additional Sources (L154), Technical Supplement (L68)"
+    source_needed: "None new: source #12 (product page, accessed 2026-12-13) says
+      fallow passes are at no additional cost; the $1 figure is from #6 (Nov 2025).
+      Date the $1 figure to 2025 or remove it"
+    status: verified
+    date_added: "2026-12-13"
+    note: "Found by the independent verify-all pass (F1). Contradicted by the cited source."
+    date_resolved: "2026-12-13"
+    resolution: "Fixed 2026-12-13: all 3 documents now give $5 per in-crop acre [#12], date the $1 fallow fee to 2025 [#6], and say fallow passes carry no additional cost by late 2026 [#12]."
+
+  - claim: "Hindman has been senior vice president and CTO since 2020"
+    document: "Main Case (L15)"
+    source_needed: "None new: 10-K (#3) lists SVP & CTO (2023), CTO (2020).
+      Reword and cite #3"
+    status: verified
+    date_added: "2026-12-13"
+    note: "Found by the independent verify-all pass (F2). #1's bio compresses the dates."
+    date_resolved: "2026-12-13"
+    resolution: "Fixed 2026-12-13: Main Case and Additional Sources now say CTO since 2020 and SVP since 2023, cited to the 10-K [#3]."
+
+  - claim: "The three pricing paths (pay per unsprayed acre, flat license,
+      free tools) cited to WSJ #24"
+    document: "Main Case (L19)"
+    source_needed: "Re-cite: per-acre guarantee and license are in #12 and #6;
+      only the free JD/Operations Center is in #24"
+    status: verified
+    date_added: "2026-12-13"
+    note: "Miscitation (W1)."
+    date_resolved: "2026-12-13"
+    resolution: "Fixed 2026-12-13: per-acre guarantee and license re-cited to [#6, #12]; free tools stay on [#24]."
+
+  - claim: "Deere pledged not to share farmers' data without permission"
+    document: "Main Case (L103)"
+    source_needed: "#24 says JD data only. Narrow the wording to match"
+    status: verified
+    date_added: "2026-12-13"
+    note: "Scope broadened in paraphrase (W3)."
+    date_resolved: "2026-12-13"
+    resolution: "Fixed 2026-12-13: Main Case now says Deere pledged not to share any JD data with other parties without farmers' permission [#24]."
+
+  - claim: "Farmers expect to restore equipment spending first when profits
+      recover; 'some farmers' use Ag Leader with Deere equipment"
+    document: "Technical Supplement (L74, L84)"
+    source_needed: "#10 says 36% (not farmers generally); #24 names one farmer.
+      Reword to match the sources"
+    status: verified
+    date_added: "2026-12-13"
+    note: "Overgeneralizations (W7). Other warnings W2, W4-W6, W8-W10 are in
+      verify-all-2026-12-13.log, not tracked here because they are labeling or
+      citation-placement fixes, not unsupported claims."
+    date_resolved: "2026-12-13"
+    resolution: "Fixed 2026-12-13: Supplement now gives McKinsey's 16%/36% split and names the one farmer (Berg) who uses Ag Leader."
+  - claim: "Green-on-green capability was added with See & Spray Generation 2"
+    document: "Technical Supplement (L15)"
+    source_needed: "None new: #7 (Australia) says Gen 2 will deliver green-on-green;
+      #35/#6 show U.S. in-crop (green-on-green) spraying since 2021. Limit the
+      sentence to Australia"
+    status: verified
+    date_added: "2026-12-13"
+    note: "New defect introduced by the correction round (N1 in
+      verify-all-2026-12-13-recheck.log). The 5 items fixed in that round were
+      re-checked against their sources and confirmed fixed."
+    date_resolved: "2026-12-13"
+    resolution: "Fixed 2026-12-13: Supplement L15 now says green-on-green targets weeds within a crop and that Deere added it with Gen 2 in Australia in 2026 [#7]; the redundant Australia bullet was cut."

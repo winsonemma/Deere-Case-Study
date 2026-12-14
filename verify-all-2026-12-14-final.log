@@ -1,0 +1,66 @@
+# Case Study Quality Report — Final independent pass
+
+Generated: Monday, December 14, 2026, 12:06 AM – 12:08 AM ET
+Case: Deere & Company — AI-powered precision agriculture (See & Spray pricing decision)
+Documents checked: 3 of 3 required (additional_sources, main_case, supplement), plus exports/ (.md and .pdf) and the clean copy ITEC617/Deere-Case-Study
+Verifier: independent. This is the same verifying session as the 2026-12-13 pass and re-check. It did not write the drafts or make any corrections, and it changed nothing in case-study/, exports/ or the clean copy.
+
+## Frozen state
+
+| File | Words | Range | MD5 |
+|---|---|---|---|
+| case-study/Deere_Additional_Sources.md | 4,749 | 3,000–5,000 | 0249ddcbca1db96cd30ef37b838d1711 |
+| case-study/Deere_Case.md | 2,965 | 1,500–3,000 | a4017c1f2c452b339a6a880b3e35e08f |
+| case-study/Deere_Supplement.md | 1,495 | 500–1,500 | f8d281483da893f7cff3e85c084f376d |
+
+Re-read at 12:07 AM: unchanged. All three are within range (the Supplement by 5 words). Clean copy HEAD: fb7ec24 (2026-12-14 00:05 ET).
+
+## Executive Summary
+
+| Check | Units examined | Pass | Warn | Fail |
+|---|---|---|---|---|
+| Changes since re-check | 23 changed lines diffed against the 11:29 PM tree and checked against their sources | 22 | 1 (low) | 0 |
+| Quotes | 110 spans traced by script against sources/ | 106 verbatim + 4 bibliography titles (™ / scanned PDF, unchanged) | 0 | 0 |
+| Call quotes vs Deere official transcript | 5 spans checked in the OCR text of the official transcript | 5 | 0 | 0 |
+| Earlier findings (F1, F2, W1–W10, N1) | 13 checked for regression | 13 still fixed | 0 | 0 |
+| Exports | 3 export .md files compared with case-study/ (ignoring blank lines, page breaks and heading levels); 3 PDFs text-extracted and searched for new and old wording | 6 | 0 | 0 |
+| Clean copy | 12 files hash-compared with the private repo; filenames of all 3 commits in its history and all tracked files searched for licensed sources; licensed-text markers searched | 12 identical; 0 licensed files in history or working tree; no remote | 1 (judgment) | 0 |
+| Verification debt | 9 items read | 9 resolved (1 by author attestation) | — | — |
+| Links | 4 URLs, unchanged since the 11:22 PM check | carried | — | — |
+| Financials / consistency / bias | No figures changed since the re-check; earlier results carry over (14 figures recomputed, 31 data points compared, bias MEDIUM) | carried | — | — |
+
+**Overall Status: PASS (Ready for Use).** No critical issues. Clean date for the Verification Pledge: **December 14, 2026** (tree frozen at 12:06 AM ET, hashes above).
+
+## What changed since the re-check, and verdicts
+
+- N1 fixed: Supplement L15 now limits Gen 2 green-on-green to Australia [#7], and the duplicate bullet is cut. Matches #7.
+- Call quotes: "Ag" changed to "ag" in AS Exhibit 1b and bibliography #4. All 4 Seibert/Revich spans, plus the Supplement's "multiple passes of activity and data on the same field", are verbatim in the official transcript's OCR text. The official transcript is filed in sources/transcripts/. (I checked the OCR text, not the page images.)
+- Hindman audio item: closed as the author's own verification ("checked against audio by the author, December 14, 2026"), relayed from Emma's message. The verifier did not hear the audio. The quotes still match the saved machine transcripts word for word, so the check found no wording changes. The documents attribute the check to the author, which is the honest position.
+- New disclaimer prefix ("AI-Assisted Case Study", methodology 4.5.0) and "About This Case" footers in all 3 documents: consistent across them, and consistent with case-config.yaml (template 4.5.0, course and institution).
+- AS methodology note: lists the checks run; "all 9 items resolved" matches verification-debt.yaml (9 items, all verified).
+- Supplement intro sentence shortened (word budget). No content lost.
+
+## Warnings (low; do not block)
+
+L1. AS methodology note: "No source gives the views of Deere dealers, Deere employees or environmental groups." Deere employees *are* quoted (Hartsock, Seidl, Seibert, Ladd), and Niday is a former employee. Probably meant rank-and-file employees. Consider "rank-and-file Deere employees". Wording only.
+L2. Footers say "independent checks December 13, 2026". That is accurate for the first two passes; this final pass is dated December 14. Optional update.
+L3. Clean copy (judgment, not a licensed-file breach): besides public Deere, government and university documents, it includes full-text captures of third-party web content: the Pioneers of AI transcript (Masters of Scale), the Farm Journal YouTube captions, the McKinsey web summary, and the Farm Policy News roundup (which quotes NYT and AP). These weren't on the licensed list, but they are copyrighted. Before publishing the repo as public, decide whether to keep them or replace them with links. Your call.
+
+## Clean-copy spot-check (detail)
+
+- Identical to the private repo (MD5): 3 case-study drafts, 3 export .md, 3 export PDFs, verification-debt.yaml, ai-usage-log.md, Source_Registry.md.
+- Missing from the clean copy, as intended: 41 licensed files (WSJ, NYT, Zacks, News Bites, Agri Marketing, Fox Business/ProQuest, Avent x2, DeLay, Thunderbird, Motley Fool, WSJ paid program). Only other differences: .gitignore (adds the licensed patterns) and sources/LICENSED_SOURCES_NOT_INCLUDED.md.
+- Git history (3 commits): no licensed filename in any commit. No untracked files. No remote configured (not published).
+- Content search for licensed-article markers (Dow Jones reprint notice, "personal, non-commercial use", proquest.com, openathens, Subscriber Agreement): the only hit is the phrase "NYT via OpenAthens" in verify-all-2026-12-13.log (a mention, not article text).
+
+## Pre-Publication Checklist
+
+- [x] All critical issues resolved
+- [x] Verification debt at zero (1 item by author attestation)
+- [x] Financial figures verified against sources
+- [x] Bias acknowledged (methodology note lists missing perspectives)
+- [x] Disclaimers added
+- [x] Cross-document alignment confirmed
+- [x] PDF exports generated and match current text
+- [ ] Verification Pledge signed by the author
+- [ ] Decide on L3 before making the clean copy public

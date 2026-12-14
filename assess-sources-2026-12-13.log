@@ -1,0 +1,120 @@
+# Source Assessment Report
+
+Generated: 2026-12-13, ~6:40 PM ET (Session 1)
+Case: Deere & Company (John Deere) — AI-powered precision agriculture and digital farming: reducing chemical use, improving resource efficiency, advancing sustainable farming
+Protagonist: Jahmy Hindman, SVP & CTO
+
+Rescan of sources/: no unregistered files. Every file maps to a registered source (PDFs and their .txt extractions count as one source).
+
+## Source Tier Breakdown
+
+| Tier | Count | Sources |
+|------|-------|---------|
+| T1 — Primary (in repo) | 12 | #1 Hindman podcast, #2 FY26 earnings release, #3 FY25 10-K, #4 Q4 2026 call transcript, #5 Business Impact Report 2025, #6 See & Spray 5M acres release, #7 Rural News (Australia), #8 FTC release, #9 Farm Policy News roundup, #11 USDA ERS EIB-248, #12 See & Spray product page, #13 Q4 2026 call slides |
+| T2 — Partial | 1 | #10 McKinsey Global Farmer Insights 2026 (web summary; 40-page PDF not in repo) |
+| T3 — Referenced only | 0 | — |
+| **Total** | **13** | |
+
+## Source Type Distribution
+
+| Type | Count | T1 | T2 | T3 |
+|------|-------|----|----|----|
+| Primary Interviews / transcripts | 2 (#1, #4) | 2 | 0 | 0 |
+| Financial Documents | 4 (#2, #3, #13; #5 impact report counted under reports) | 3 | 0 | 0 |
+| News Coverage | 4 (#6, #7, #8, #9) | 4 | 0 | 0 |
+| Industry / Analyst Reports | 3 (#5, #10, #11) | 2 | 1 | 0 |
+| Other (product page) | 1 (#12) | 1 | 0 | 0 |
+
+## Assessment Scores
+
+| Dimension | Score | Gate | Summary |
+|-----------|-------|------|---------|
+| Depth | 3/5 | YELLOW | One rich protagonist interview (41 min) plus a CEO/IR earnings call, but only one source in Hindman's own voice, it is ASR, and nothing yet shows a specific decision he faces or how he reasoned through it |
+| Breadth | 3/5 | YELLOW | Five source types and a regulator view (FTC), but no farmer/customer voice, no competitor coverage, no independent business press, no dealer or employee view |
+| Reliability | 3/5 | YELLOW | Strong first-party records (10-K, earnings) and every web capture verified against the live page; but the headline outcome claims (herbicide savings, yield gains, acres) trace only to Deere, and Deere-sponsored trials |
+| Completeness | 3/5 | YELLOW | Enough for Additional Sources and the financial/adoption story; Main Case lacks a defined decision point; Supplement lacks competitive landscape; outcome claims not independently confirmed |
+| **Dimension average** | **3.0/5** | **YELLOW** | |
+| **Overall (after independence cap)** | — | **RED** | Independence cap binds (see below) |
+
+## Source Integrity
+
+| # | Source | Tier | Independence | Specific interest | Processing |
+|---|--------|------|--------------|-------------------|------------|
+| 1 | Pioneers of AI podcast (Hindman) | T1 | INTERESTED (mild) | Media podcast; host has known Hindman since CES | **ASR** (page says auto-generated, not fully corrected). Audio/video available on YouTube for checking quotes |
+| 2 | FY26 earnings release | T1 | COMPANY | Deere's own results | VERBATIM / EXTRACTED |
+| 3 | FY25 10-K | T1 | COMPANY | Legal filing (highest credibility for company facts) | EXTRACTED |
+| 4 | Q4 2026 earnings call (Motley Fool) | T1 | COMPANY speakers via INTERESTED third party | Motley Fool sells investing services; states transcript may contain errors. Its Takeaways/Summary are not Deere's words | Third-party transcript, EXTRACTED |
+| 5 | Business Impact Report 2025 | T1 | COMPANY | Deere's self-reported impact metrics | EXTRACTED |
+| 6 | See & Spray 5M acres (CropLife reprint) | T1 | COMPANY | Deere press release | VERBATIM |
+| 7 | Rural News — Australia 10M acres | T1 | INTERESTED | Reads as Deere-supplied copy | VERBATIM |
+| 8 | FTC settlement release | T1 | INTERESTED | Government plaintiff describing its own win | VERBATIM |
+| 9 | Farm Policy News roundup | T1 | **INDEPENDENT** | University news service (quotes NYT, AP second-hand) | VERBATIM |
+| 10 | McKinsey Global Farmer Insights 2026 | T2 | INTERESTED | Consultancy summarizing its own survey; sells ag advisory | VERBATIM (exhibits missing) |
+| 11 | USDA ERS EIB-248 | T1 | **INDEPENDENT** | Federal statistical agency, peer-reviewed | EXTRACTED; data 2013–2019, predates See & Spray |
+| 12 | See & Spray product page | T1 | COMPANY | Marketing page | VERBATIM |
+| 13 | Q4 2026 earnings slides | T1 | COMPANY | Investor presentation | EXTRACTED (charts lose layout) |
+
+- Independent sources: 2 of 13 — **independent_share = 15%**, cap: **RED** (below 20%)
+- Sources that cannot support verbatim quotation: 1 — #1 (ASR). Verify any Hindman quote against the YouTube audio before using quotation marks. #4 is a third-party transcript: quote with attribution to the call, and prefer Deere's official transcript if it can be obtained.
+- Integrity flags: none newly found; classifications from registration stand.
+
+## Minimum Viable Source Check
+
+| Requirement | Status | Details |
+|-------------|--------|---------|
+| T1 primary with protagonist voice | MET | #1 Pioneers of AI (ASR — quote with care) |
+| T1 financial source | MET | #2, #3, #13 |
+| 2+ news/industry from different pubs | MET | CropLife, Rural News, FTC, Farm Policy News, McKinsey, USDA |
+
+## Bias Check
+
+- Company-generated sources: 7 of 13 (54%) — #2, #3, #4, #5, #6, #12, #13
+- Interested (non-company) sources: 4 of 13 (31%) — #1, #7, #8, #10
+- Independent sources: 2 of 13 (15%) — #9, #11
+- **Bias risk: HIGH** (>50% from the company itself)
+- Missing perspectives: farmers/customers (adopters and non-adopters), independent agronomists/weed scientists, competitors (CNH/Raven, AGCO/Precision Planting, Greeneye, Carbon Robotics, Bilberry/Trimble), dealers, employees, independent business journalists, environmental groups
+
+## Strengths
+
+- Protagonist in his own words for 41 minutes on exactly this topic (See & Spray, data, gen AI, autonomy, right to repair)
+- Current financials through FY2026 (released Nov 25, 2026) plus the FY2025 10-K
+- Hard adoption metrics from three company documents that agree with each other (engaged acres, digital users, See & Spray acres)
+- A genuine tension already visible: right to repair and data control (FTC settlement, July 2026) vs. Deere's "own the tech stack" model
+- A second tension: farm downturn (McKinsey: farmers cutting spend, demanding quick ROI) vs. Deere's per-acre pricing and 2030 digital targets
+- Every web capture verified line-by-line against its live page
+
+## Gaps and Recommendations
+
+### HIGH PRIORITY (blocking — must fix before writing)
+
+1. **Independent evidence that See & Spray actually reduces chemical use.** The case topic rests on this claim, and today only Deere supports it. Leads (free, found 2026-12-13, not yet read):
+   - University of Arkansas Division of Agriculture research on See & Spray effectiveness: https://uaex.uada.edu/media-resources/news/2025/march/03-10-2025-see-and-spray-research.aspx and fact sheet https://www.uaex.uada.edu/publications/pdf/FSA2225.pdf (check who funded it)
+   - Peer-reviewed: "Weed population impacts using targeted herbicide applications with See & Spray in soybean over a three-year period," *Weed Technology* (Cambridge): https://resolve.cambridge.org/core/journals/weed-technology/article/weed-population-impacts-using-targeted-herbicide-applications-with-see-spray-in-soybean-over-a-threeyear-period/8F4144F947C019457B6B72E221738323
+   - Iowa State Extension, "Precision Spraying Technology": https://crops.extension.iastate.edu/cropnews/2024/08/precision-spraying-technology
+   - Montana State NARC fallow trials: https://agresearch.montana.edu/narc/Programs_and_projects/narc-precisionag/newsletterprecisionagupdate/october2025.html
+2. **Independent business journalism on Deere's tech strategy.** At least 2 articles from WSJ, Bloomberg, Reuters, NYT or FT (AU library) on Deere's precision-tech/subscription model and farmer reaction. Also the original NYT (Emmett Lindner) and AP (Sarah Raza) right-to-repair stories quoted in #9.
+   - Adding the items in 1 and 2 (about 5 independent sources) moves independent_share to roughly 7 of 18 = 39%, which removes the cap.
+
+### MEDIUM PRIORITY (would strengthen the case)
+
+3. **Define the decision Hindman faces.** No source yet shows a specific choice. Candidates the sources support: (a) how to price and package See & Spray (per-acre savings guarantee vs. $28K unlimited license vs. hardware) during a farm downturn; (b) how open to make data and repair tools after the FTC settlement without weakening the tech-stack strategy; (c) how fast to push Gen 2 green-on-green and the 2030 digital targets when farmers are cutting spend. A second Hindman source (CES 2026 keynote; RDO Equipment podcast "John Deere's CTO speaks on the future of farming") would help pin this down.
+4. **Farmer and critic voices.** Farmer interviews in DTN/Progressive Farmer or Successful Farming; right-to-repair advocates (U.S. PIRG, National Farmers Union).
+5. **Competitive landscape for the Supplement.** Coverage of CNH (Raven), AGCO (Precision Planting), Greeneye Technology, Carbon Robotics, Bilberry/Trimble targeted spraying.
+
+### NICE TO HAVE
+
+6. Deere's official Q4 2026 call transcript or webcast audio (to replace the third-party transcript for quotes).
+7. The full McKinsey PDF (exhibits), to move #10 from T2 to T1.
+8. Recent DTN pieces already found: "Deere Talks Tech, Parts Strategies" (Mar 10, 2026) and "Deere launches into AI race with 'JD'" (Sept 1, 2026). Trade press, so classify carefully.
+
+## Go / No-Go Recommendation
+
+**RED: Need more sources first.** The four dimensions average YELLOW (3.0), and the minimum source check is met. But only 2 of 13 sources are independent (15%), which caps the overall gate at RED under the kit's rules. That matters here because the case's core claim, that AI-powered spraying cuts chemical use, is currently supported only by Deere's own figures and Deere-sponsored trials.
+
+This is a narrow fix, not a restart: about five independent sources (items 1 and 2 above) clear the cap. Until then, Deere's sources can still be used for what Deere says and decided (strategy, Hindman's reasoning, financials), just not as proof of outcomes.
+
+## Suggested Next Steps
+
+1. Capture the University of Arkansas and *Weed Technology* See & Spray studies (free; Claude can fetch and verify them).
+2. Pull 2–3 WSJ/Bloomberg/Reuters/NYT articles on Deere's precision-tech business through the AU library and drop them in `sources/news/`.
+3. Choose the decision point for the Main Case (see item 3), then re-run `/assess-sources`.

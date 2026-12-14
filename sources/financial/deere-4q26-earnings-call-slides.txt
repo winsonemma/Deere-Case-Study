@@ -1,0 +1,451 @@
+4Q 2026 Earnings Call
+25 November 2026
+Forward-Looking Statements
+    These materials and the accompanying earnings call include forward-looking statements within the meaning of the safe harbor provisions of the Private Securities Litigation Reform Act of
+    1995. Forward-looking statements may be identified by words such as “forecast,” “guidance,” “project,” “target,” “outlook,” “prospects,” “expect,” “estimate,” “will,” “goal,” “plan,”
+    “anticipate,” “intend,” “predict,” “believe,” “likely,” “future,” “could,” “may,” or other similar words or phrases, including the negative variations of such words or phrases. Examples of
+    forward-looking statements include, among others, comments and information concerning the Company’s plans and projections for the future, the agricultural industry, cash priorities,
+    estimates and assumptions with respect to economic, political, supply chain, energy, technological and weather matters, market acceptance of the Company’s products, benefits of
+    acquisitions and divestitures as well as integration of businesses, anticipated transaction costs.
+
+    Forward-looking statements are neither historical facts nor assurances of future performance. Instead, they are based only on management’s current beliefs, expectations and
+    assumptions regarding the future of the Company’s business, plans and strategies, projections, anticipated events and trends, the economy, and other future conditions. Forward-looking
+    statements are subject to inherent uncertainties, risks, changes in circumstances, and other factors that are difficult to predict and many of which are outside of the Company’s control and
+    may cause our actual results to differ materially from those projected in these forward-looking statements. Among these factors are risks related to the agricultural business cycle;
+    construction and forestry activity; macroeconomic conditions, including unemployment, inflation, interest rate volatility, and energy price increases resulting from geopolitical conflicts; the
+    uncertainty of government policies and actions with respect to the global trade environment including increased and contested tariffs; exposure to risks and events beyond our control in
+    countries in which we operate, such as economic and political instability, worldwide demand for food and different forms of renewable energy impacting the price of farm commodities;
+    higher fuel prices; rationalization, restructuring, relocation, expansion and/or reconfiguration of manufacturing and warehouse facilities; accurately forecasting customer demand for
+    products and services; delays or disruptions in our supply chain, including those arising from geopolitical conflicts; changes in climate patterns, unfavorable weather events, and natural
+    disasters; higher interest rates and currency fluctuations; negative economic conditions in the financial industry which could impact our financial services segment; changes in tax rates,
+    tax legislation, or exposure to additional tax liabilities; adapting in highly competitive markets; challenges in executing and realizing the benefits of our business strategies; dealer practices
+    and their ability to manage new and used inventory, distribute our products, and provide support and service for precision technology solutions; the ability to realize anticipated benefits of
+    acquisitions and joint ventures, including challenges with successful integration; negative claims or publicity that damage our reputation or brand; the ability to attract, develop, engage,
+    and retain qualified employees; the impact of workforce reductions on company culture, employee retention and morale, and institutional knowledge; labor relations and contracts,
+    including work stoppages and other disruptions; security breaches, cybersecurity attacks, technology failures, and other disruptions to our products or to critical infrastructure; leveraging
+    artificial intelligence and machine learning within our business processes; changes to existing laws and regulations, including the implementation of new, more stringent laws, as well as
+    compliance with these laws and regulations; and investigations, claims, lawsuits, or other legal proceedings. For a discussion of risks and uncertainties impacting our business, see “Item
+    1A Risk Factors” in our most recent Annual Report on Form 10-K, as updated by our subsequent filings with the U.S. Securities and Exchange Commission. Investors should refer to and
+    consider the information on risks and uncertainties in addition to the information presented here.
+
+    All forward-looking statements made in these materials and the accompanying earnings call are based only on information currently available and speak only as of the date on which they
+    are made. You should not place undue reliance on forward-looking statements. The Company, except as required by law, undertakes no obligation to update or revise any forward-looking
+    statements whether as a result of new developments or otherwise.
+
+    These materials and the accompanying earnings call may contain non-GAAP financial measures. Non-GAAP measures should be viewed as a supplement to, and not in isolation from, or
+    as a substitute for the Company’s GAAP measures of performance and the financial results calculated in accordance with GAAP and reconciliations from these results should be carefully
+    evaluated.
+
+
+
+2      John Deere | 4Q 2026 Earnings Call | November 25, 2026
+FY 2026 Results
+($ millions except where noted)
+
+
+    Net Sales and                               Net Sales              Net Income             Diluted EPS
+                                             (Equipment Operations)       (attributable to       ($ per share)
+     Revenues                                                           Deere & Company)
+
+
+
+    $45,684      $47,704                    $38,917        $41,292
+
+                                                                      $5,027        $4,860   $18.50        $17.95
+
+
+
+
+    FY 2025      FY 2026                    FY 2025       FY 2026     FY 2025      FY 2026   FY 2025      FY 2026
+
+
+
+              4%                                        6%                      3%                     3%
+
+
+
+
+3      John Deere | 4Q 2026 Earnings Call | November 25, 2026
+4Q 2026 Results
+($ millions except where noted)
+
+
+    Net Sales and                               Net Sales               Net Income             Diluted EPS
+                                             (Equipment Operations)        (attributable to       ($ per share)
+     Revenues                                                            Deere & Company)
+
+
+
+    $12,394      $12,115                      $10,579        $10,514
+
+                                                                       $1,065        $1,051
+                                                                                               $3.93         $3.89
+
+
+
+
+4Q 2025          4Q 2026                      4Q 2025        4Q 2026   4Q 2025      4Q 2026   4Q 2025      4Q 2026
+
+
+
+              2%                                        1%                       1%                     1%
+
+
+
+
+4      John Deere | 4Q 2026 Earnings Call | November 25, 2026
+   Production & Precision Ag
+   4Q 2026 Results $ in millions
+
+
+Net Sales 15%                                                                      Operating Profit Comparison
+$4,740                                                             ($305)
+                                                      $604
+                $4,018
+                                                                                                                                 $47       ($60)
+                                                                                                                         $17
+                                                                                                              $65
+                                                                                       $49        ($34)                                            $406
+                                                                             $23
+
+
+
+
+4Q 2025         4Q 2026                              4Q 2025       Volume/   Price    Currency   Warranty   Production   SA&G/   Special   Other   4Q 2026
+                                                                     Mix                                      Costs       R&D     Items
+
+
+
+
+   5      John Deere | 4Q 2026 Earnings Call | November 25, 2026
+   Small Ag & Turf
+   4Q 2026 Results $ in millions
+
+
+Net Sales 10%                                                                  Operating Profit Comparison
+
+                                                                                                                            $24      ($22)
+                 $2,703                                                                                            $11
+                                                                                                        $50
+$2,457                                                                                                                                        $233
+
+                                                                                            $52
+
+
+                                                                                  $8
+                                                                       $35
+
+                                                               $50
+
+
+
+
+                                                   $25
+4Q 2025         4Q 2026                           4Q 2025    Volume/   Price    Currency   Warranty   Production   SA&G/   Special    Other   4Q 2026
+                                                               Mix                                      Costs       R&D     Items
+
+
+
+
+   6      John Deere | 4Q 2026 Earnings Call | November 25, 2026
+Ag and Turf
+Industry Outlook (in units) – FY 2027
+
+    U.S. and CANADA                                       U.S. and CANADA     EUROPE AG
+    LARGE AG                                              SMALL AG and TURF
+
+
+
+
+           Up 5-15%                                            ~Flat           Flat to down 5%
+
+
+
+    SOUTH AMERICA AG                                      ASIA AG
+    (tractors and combines)
+
+
+
+
+        Flat to up 5%                                          ~Flat
+
+
+
+Source: Deere & Company forecast as of 25 November 2026
+
+
+
+7     John Deere | 4Q 2026 Earnings Call | November 25, 2026
+Production & Precision Ag
+Business Segment Outlook $ in millions
+
+                             Net Sales                             Operating Margin
+                                                     5-15%
+                                                                               12.5-14.5%
+
+
+
+
+               $15,682                                           11.3%
+
+
+
+
+                 FY 2026                          FY 2027 Fcst   FY 2026        FY 2027 Fcst
+
+
+
+
+Source: Deere & Company forecast as of 25 November 2026
+
+
+
+8     John Deere | 4Q 2026 Earnings Call | November 25, 2026
+Small Ag & Turf
+Business Segment Outlook $ in millions
+
+                             Net Sales                             Operating Margin
+
+
+                                                    ~Flat                     12.5-13.5%
+
+
+
+
+                                                                15.1%
+               $11,739
+
+
+
+
+                FY 2026                          FY 2027 Fcst   FY 2026        FY 2027 Fcst
+
+
+
+
+Source: Deere & Company forecast as of 25 November 2026
+
+
+
+9     John Deere | 4Q 2026 Earnings Call | November 25, 2026
+   Construction & Forestry
+   4Q 2026 Results $ in millions
+
+
+Net Sales 12%                                                                        Operating Profit Comparison
+
+                                                                             $137         $9         $1        ($56)
+                 $3,793
+                                                                                                                           ($34)   $24       ($75)
+$3,382
+
+                                                                   ($15)
+                                                      $348                                                                                           $339
+
+
+
+
+4Q 2025         4Q 2026
+                                                     4Q 2025       Volume/   Price      Currency   Warranty   Production   SA&G/   Special   Other   4Q 2026
+                                                                     Mix                                        Costs       R&D     Items
+
+
+
+
+   10     John Deere | 4Q 2026 Earnings Call | November 25, 2026
+Construction & Forestry
+Industry Outlook (in units) – FY 2027
+
+                                 U.S. and CANADA               U.S. and CANADA COMPACT
+                                 CONSTRUCTION EQUIPMENT        CONSTRUCTION EQUIPMENT
+
+
+
+
+                                     Flat to up 5%               Flat to up 5%
+
+
+
+                                 GLOBAL FORESTRY               GLOBAL ROADBUILDING
+
+
+
+
+                                           ~Flat                 Flat to up 5%
+
+
+
+Source: Deere & Company forecast as of 25 November 2026
+
+
+
+11    John Deere | 4Q 2026 Earnings Call | November 25, 2026
+Construction & Forestry
+Business Segment Outlook $ in millions
+
+                             Net Sales                                Operating Margin
+                                                   Flat - 10%                      9.5-11.5%
+
+
+
+
+                $13,871                                            10.6%
+
+
+
+
+                 FY 2026                            FY 2027 Fcst   FY 2026         FY 2027 Fcst
+
+
+
+
+Source: Deere & Company forecast as of 25 November 2026
+
+
+
+12    John Deere | 4Q 2026 Earnings Call | November 25, 2026
+Financial Services
+Net Income – Results and Outlook $ in millions
+
+
+
+                       Quarter Results                           Fiscal Year Outlook
+
+
+
+
+                                                                                ~ $900
+                  $293                                         $885
+                                                     $231
+
+
+
+
+                4Q 2025                            4Q 2026     FY 2026         FY 2027 Fcst
+
+
+
+
+Source: Deere & Company forecast as of 25 November 2026
+
+
+
+13    John Deere | 4Q 2026 Earnings Call | November 25, 2026
+        Deere & Company Outlook
+
+
+FY 2027 FORECAST
+
+Net Income+                                                       Effective          Net Operating
+(attributable to Deere & Co.)
+                                                                  Tax Rate*          Cash Flow*
+
+$4.5-5.25B
++Includes an estimated one-time, non-cash pension
+                                                                  23-25%             $4.5-5.5B
+settlement charge of $0.25 to $0.40 billion
+
+
+
+
+                                              Research and Development Expenses*   Up slightly
+                                  Other
+                                              Capital Expenditures*                ~$1.5B
+
+
+
+        *Equipment Operations
+        Source: Deere & Company forecast as of 25 November 2026
+
+
+        14     John Deere | 4Q 2026 Earnings Call | November 25, 2026
+Appendix
+
+
+
+
+  15   John Deere | 4Q 2026 Earnings Call | November 25, 2026
+October 2026 Retail Sales (Rolling 3 Months)
+and Dealer Inventories
+ Retail Sales
+ U.S. and Canada Ag                                                                               Industry*                Deere**
+ 2WD Tractors (< 40 PTO hp)                                                                             8%          In-line with the industry
+
+ 2WD Tractors (40 < 100 PTO hp)                                                                         9%          In-line with the industry
+
+ 2WD Tractors (100+ PTO hp)                                                                             7%          Flat
+
+ 4WD Tractors                                                                                           7%          In-line with the industry
+
+ Combines                                                                                              14%          Down more than the industry
+
+
+ Deere Dealer Inventories***
+ U.S. and Canada Ag                                                                                   2026                  2025
+ 2WD Tractors (100+ PTO hp)                                                                            31%                  23%
+ Combines                                                                                               4%                   8%
+
+
+* As reported by the Association of Equipment Manufacturers
+** As reported to the Association of Equipment Manufacturers
+*** In units as a % of trailing 12 months retail sales, as reported to the Association of Equipment Manufacturers
+
+
+16     John Deere | 4Q 2026 Earnings Call | November 25, 2026
+October 2026 Retail Sales (Rolling 3 Months)
+
+ Retail Sales
+ Europe Ag                                                       Deere*
+ Tractors                                                      Down low double digits
+ Combines                                                      Down double digits
+
+
+
+ Retail Sales
+ U.S. and Canada                                                 Deere*
+ Selected Turf and Utility Equipment                           Up single digit
+ Earthmoving and Forestry                                      Flat
+
+
+
+
+* Based on internal sales reports
+
+
+17    John Deere | 4Q 2026 Earnings Call | November 25, 2026
+Deere Use-of-Cash Priorities
+
+
+ CASH FROM OPERATIONS                                Equipment Operations Cash Flow from Operating Activities
+
+
+                                                     Manage the balance sheet, including liquidity, to support a rating that provides
+            COMMITTED
+                                                     access to low-cost and readily available short- and long-term funding
+           TO “A” RATING                             mechanisms (reflects the strategic nature of our financial services operation)
+
+
+       FUND OPERATING                                Fund value-creating investments in our businesses, including organic
+       & GROWTH NEEDS                                and inorganic activities.
+
+
+         COMMON STOCK                                Consistently and moderately raise dividend targeting a 25-35% payout ratio of
+           DIVIDEND                                  mid-cycle earnings
+
+
+              SHARE                                  Repurchase shares to deploy remaining free cash flow to shareholders over
+           REPURCHASE                                the business cycle
+
+
+
+
+18   John Deere | 4Q 2026 Earnings Call | November 25, 2026
+Deere & Company’s 1Q 2027 earnings call
+is scheduled for 9:00 a.m. Central Time on
+Thursday, 18 February 2027.
+
+
+
+
+19   John Deere | 4Q 2026 Earnings Call | November 25, 2026
+

@@ -1,0 +1,129 @@
+# Case Study Quality Report
+
+Generated: Sunday, December 13, 2026, 11:20 PM – 11:25 PM ET
+Case: Deere & Company — AI-powered precision agriculture (See & Spray pricing decision)
+Documents checked: 3 of 3 required (additional_sources, main_case, supplement; teaching_note optional, not present)
+Verifier: independent — a fresh Claude session that did not author these documents. It read the drafts and the sources/ corpus cold.
+
+## Frozen state
+
+| File | Words | Bytes | MD5 |
+|---|---|---|---|
+| case-study/Deere_Additional_Sources.md | 4,561 | 30,012 | 539f2567ab00f57fab6b9b577b6ad79c |
+| case-study/Deere_Case.md | 2,837 | 16,790 | 24e75d8e78b72e370c70a1b977055666 |
+| case-study/Deere_Supplement.md | 1,463 | 9,229 | d220743339e2e31d00a211e7b38b93cd |
+
+Re-read at end of run (11:23 PM ET): word counts and hashes unchanged. Report is valid for this tree.
+Nothing in case-study/ was edited by the verifier.
+
+## Executive Summary
+
+| Check | Units examined | Pass | Warn | Fail |
+|-------|----------------|------|------|------|
+| Consistency | 31 data points compared across the 3 documents | 29 | 1 | 1 |
+| Sources | 247 citation markers read; ~120 distinct factual claims traced by hand to the file text (count approximate) | all but 11 | 9 | 2 |
+| Quotes | 109 quoted spans traced by script (26 Main Case, 80 Additional Sources, 3 Supplement) | 105 verbatim + 4 bibliography titles (™ symbol / scanned PDF) | 4 (labeling/attribution) | 0 |
+| Financials | 14 figures recomputed | 14 | 0 | 0 |
+| Links | 4 URLs requested (built-in browser) | 4 | 0 | 0 |
+| Bias | 11 named voices in Main Case | — | MEDIUM | — |
+| Cross-Document | 12 alignments checked | 11 | 1 | 0 |
+
+Every quoted passage is in the source files, character for character (after normalizing curly quotes/dashes). The 2 open debt items (ASR Hindman quotes; Motley Fool call quotes) are noted, not re-litigated.
+
+**Overall Status**: Needs Review. Two factual errors (F1, F2) should be fixed before submission; the rest are warnings.
+
+## Verification Debt Summary
+
+| Status | Count |
+|--------|-------|
+| Unverified claims | 2 (carried) + 5 (new, this pass) = 7 |
+| Flagged items | 0 |
+| Verified (resolved) | 1 |
+| Removed | 0 |
+| **Open (needs action)** | **7** |
+
+## Critical Issues (Must Fix)
+
+F1. Fallow fee stated as current, but the cited product page says fallow is free.
+  - Main Case L74: "$5 per in-crop acre and $1 per fallow acre [#6, #12]" under "By late 2026 its product page offered..."
+  - Additional Sources L154 (table "How Deere charges [#12, #6]"): "Application Savings Guarantee, fallow | $1 per acre not sprayed [#6]"
+  - Supplement L68: "$5 per unsprayed in-crop acre ($1 fallow)"
+  - Source #12 (accessed 2026-12-13) lists only "In Crop Herbicide: $5 USD / acre not sprayed" and says "there's no additional cost for fallow application passes." The $1 fallow fee is from the Nov 2025 release (#6). Either drop the $1 figure or date it ("in 2025; by late 2026 fallow passes were free").
+
+F2. Hindman's title date contradicts the 10-K.
+  - Main Case L15: "senior vice president and chief technology officer since 2020 [#1]"
+  - Source #3 (FY2025 10-K, executive officers list): "Senior Vice President and Chief Technology Officer (2023) - Chief Technology Officer (2020)". The podcast bio (#1) compresses this. Fix: "CTO since 2020 and senior vice president since 2023 [#3]". (Additional Sources L32 "CTO since 2020" is correct.)
+
+## Warnings (Should Review)
+
+W1. Main Case L19 — miscitation. The three pricing paths (pay per acre not sprayed; flat license; free tools) are all cited to [#24]. #24 (WSJ) covers only the free JD assistant and Operations Center. The first two come from #12/#6. Re-cite.
+
+W2. Main Case L19, L115–L127 — the decision is assigned to Hindman without a source showing he owns See & Spray pricing or monetization. Additional Sources L50 itself says no source has Hindman speaking about pricing or the 10% goal; the executives quoted on monetization are Hartsock (VP precision upgrades and AI data), Seibert (IR) and Ladd (#6, marketing). This is a legitimate teaching-case construction, but it is the author's framing, not a sourced fact. Consider one sentence acknowledging it, or framing the decision as Deere's with Hindman as the technology lead. Author's call.
+
+W3. Main Case L103 / Additional Sources L189 — scope broadened. Case says Deere "pledged not to share farmers' data without their permission." #24 says Deere "won't share any JD data with other parties without farmers' permission." Additional Sources gets it right ("JD assistant data"); the Main Case smooths it into a broader pledge.
+
+W4. Main Case L82 — context. The analyst question ("monetize the additional capability set") was about Operations Center/AI capability (#4, Revich), placed right after a See & Spray sentence so it reads as a See & Spray pricing question. Seibert answered both. "Deere gave no revenue figure" is accurate. Consider "asked how Deere could monetize its newer AI capabilities".
+
+W5. Main Case L52 / Additional Sources L119 — the "(U.S. and Canada)" qualifier for the 2025 5M-acre figure comes from the Q4 call (#4: "five million acres of utilization in the U.S. and Canada"), not from #6, which gives no geography. Add [#4]. Main Case also drops #6's "non-residual" qualifier on "nearly 50%" (Additional Sources keeps it).
+
+W6. Main Case L24 — "That system became the basis of See & Spray [#18]." #18 (Thunderbird) says Blue River's vision system "was then integrated into sprayers" but never names See & Spray. #14 (Arkansas) supports the link ("When John Deere acquired Blue River... the concept was expanded to identify and eradicate weeds"). Add [#14].
+  Main Case L25 — Bear Flag $250M has no citation (source is #18).
+
+W7. Supplement L74 — overgeneralized. "farmers deferring equipment purchases and expecting to restore them first when profits recover [#10]." McKinsey: 16% cut equipment first; 36% fund it first. A minority, not "farmers" generally.
+  Supplement L84 — "Ag Leader... farm-data management that some farmers use with Deere equipment [#24]" generalizes from one farmer (Berg).
+
+W8. Quote labeling (reporter's words inside quotation marks).
+  - Additional Sources L183: "His goal is a tractor "half as expensive" as Deere's [#33]" — "half as expensive" is the NYT reporter's phrasing, not Niday's quote. Label it as Additional Sources L146 already does for Berg, or remove the quotation marks.
+  - Additional Sources L32: "two quote him in news reporting" — only #23 (WSJ) is news reporting; the other is the Thunderbird teaching case (#18), whose Hindman quote isn't used. Reword.
+
+W9. Unsourced general-knowledge statements (likely AI-written, low risk but uncited):
+  - Supplement L15: definitions of green-on-brown / green-on-green (partly supported by #7; no citation).
+  - Supplement glossary L102–L113: definitions uncited. "Early Order Program — Dealer program for ordering equipment ahead of the season" is off: #4's glossary describes a sales incentive program for customers to order early.
+  - Main Case L97: "Fixed costs, such as a $28,000 license or a sprayer upgrade, are easiest to justify across thousands of acres [#14, #33]" — reasoning, not in either source.
+  - Main Case L23: "It sells about 60%..." — a Jan 2024 figure (#23) stated in present tense in a late-2026 case.
+  - Additional Sources L105: "Deere said in September 2025" — NYT reported it in Sept 2025; when Deere said it isn't stated. Use "NYT reported in September 2025".
+  - Main Case L64: "When growers set the sprayer to a low sensitivity" — the 280% result is from researchers' trial plots; "growers" comes from Norsworthy's hypothetical. Minor.
+
+W10. Stale labels.
+  - All three footers say "Verification status: author self-check only; an independent verification pass is still required." True of the frozen tree, but update after corrections and the re-verification pass.
+  - sources/reports/uark-...-capture header still says "Independence: INDEPENDENT"; the registry corrected #14 to INTERESTED. Header only, not cited text.
+  - Disclaimer (all 3, L3): "All quotes and data points have been sourced from publicly available materials." Several sources are paywalled/library (WSJ, NYT via OpenAthens, ProQuest, Thunderbird). Consider "published materials".
+
+## Bias Assessment Summary
+
+Source mix stated in Additional Sources L24 recounted from the registry: 16 independent / 10 company / 9 interested of 35 citable = 46% independent. Correct.
+Main Case voices (11): company 6 (Hindman x3, Hartsock, Norwood, Deere product page pitch); non-company 5 (Berg, Kokemiller via reporter, Enlow, ISU authors, McKinsey); Norsworthy counted as Deere-funded. Risk: MEDIUM. Every Deere and Deere-funded figure is labeled as such, which offsets most of it. No farmer critical of See & Spray is quoted; Berg's hesitation is economic, not about the product.
+
+## Detailed Reports
+
+Consistency (31 points): See & Spray acres/savings by year, Iowa State range/average/$ per acre, Arkansas 43–59%/280%/$30.49/819/2,460 acres, pricing ($28K, $10K, $5, $1), digital metrics (530M, 200M, 500K, 1.2M, 600M, 1M), FY26 net income, PPA Q4 −15%/$406M/11.3%/FY27 5–15% and 12.5–14.5%, 60% market share, 60% price rise, 14% AI use, $100/acre Canary, $59K Bonsai, $99M settlement, 10-year FTC order, Hindman title. All agree across documents except the Hindman title (Main Case vs Additional Sources vs #3; F2) and the fallow fee, which agrees across documents but not with #12 (F1). 44%/91% vs 43.9%/90.6% is rounding.
+
+Sources (~120 claims): every bracketed citation in the three documents was traced to the registry number and then to the text in the local file. 107 supported as cited; 9 warnings (W1, W3–W7, W9 items); 2 failures (F1, F2).
+
+Quotes (109 spans): every quotation found verbatim in sources/ (script, curly quotes/dashes normalized, bracketed corrections and ellipses split out); the 4 non-matches are bibliography titles that differ only by ™ or line-wrapping, or come from the scanned Agri Marketing PDF (#22). Attribution to the right file was checked by hand for every quotation in the body text. ASR quotes from #1 and #34 match the saved transcripts and use the bracket convention ([See & Spray]); still open debt item #2 (audio). Seibert/Revich call quotes match the Motley Fool file; still open debt item #3. Norwood quote comes via WSJ #27 (verbatim newspaper text), so it isn't affected by the Motley Fool item.
+
+Financials (14 recomputed): PPA Q4 sales 4,740→4,018 = −15.2%; net income 5,027→4,860 = −3.3%; 10% x $47.704B = $4.77B ≈ $4.8B; $28,000 / $5 = 5,600 acres; $25,000 / $15.70 = 1,592 ≈ 1,600 acres; 16/35 = 45.7%; Q4 net income $1.065B/$1.051B; EPS $18.50/$17.95 and $3.89 vs $4.03 (FactSet) and $4.07 (Zacks); R&D $2,177/$2,290/$2,311M and Q4 $656M (−3.7%); FY26 PPA sales $15,682M; 819/2,460 acres (as reported by #14, not recomputable without inputs). All correct.
+
+Links (4): iastate.edu, mastersofscale.com, deere.com (59% release), youtube.com — all loaded the expected page in the built-in browser at about 11:22 PM ET. The container's network cannot reach these hosts; the browser was used instead.
+
+Cross-Document (12): titles/protagonist, decision question, citation numbering scheme, Additional Sources bibliography covers every [#N] used in the Main Case and Supplement, word counts within ranges (MC 2,837 of 1,500–3,000; Supp 1,463 of 500–1,500; AS 4,561 of 3,000–5,000), disclaimers present, footers present, Supplement terms defined in glossary, Main Case pricing table matches AS Exhibit 3d, timeline dates match body, Hindman title (warn, F2).
+
+## Recommendations
+
+1. Fix F1 (fallow fee) in all three documents.
+2. Fix F2 (Hindman SVP since 2023, cite #3).
+3. Re-cite W1, W5, W6; tighten W3, W4, W7, W8.
+4. Decide on W2 (who owns the decision). Your call as author.
+5. Clear the 2 carried debt items (audio check; Deere official call replay).
+6. After fixing: freeze again and run a fresh independent re-verification (a correction round introduces new defects).
+
+## Pre-Publication Checklist
+
+- [ ] All critical issues resolved (F1, F2)
+- [ ] Verification debt at zero (or acknowledged): 7 open
+- [x] Financial figures verified against sources
+- [ ] Bias acknowledged in teaching materials
+- [ ] Disclaimers added (/add-disclaimers)
+- [x] Cross-document alignment confirmed (except F2)
+- [ ] PDF exports generated (/export-pdf)
+- [ ] Field report offered to the author (report-experience.md)
