@@ -71,3 +71,7 @@ See `verification-debt.yaml` for details.
 - Verification debt: 0 open (Hindman audio checked by Emma; call quotes checked against Deere's official transcript).
 - PDFs in `exports/` rebuilt from current text.
 - Next: fresh independent /verify-all, Verification Pledge (Emma), publish the clean copy `Deere-Case-Study` (Emma).
+
+## Status, December 14, 2026, 12:35 AM ET
+
+- PDFs in `exports/` renamed to the Canvas naming rule: `Winson_Emma_CaseStudy_1_Narrative.pdf` (Main Case), `Winson_Emma_CaseStudy_2_TechSupplement.pdf` (Technical Supplement), `Winson_Emma_CaseStudy_3_AdditionalSources.pdf` (Additional Sources). Content unchanged; `exports/*.md` keep their names.
